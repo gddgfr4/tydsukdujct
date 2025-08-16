@@ -1,0 +1,58 @@
+:root{
+  --bg:#0b1220; --panel:#0f1726; --line:#26344d; --txt:#e8f0ff; --muted:#8aa0c7; --accent:#4b6cff;
+  --jog:#16a34a; --point:#ef4444; --sup:#6366f1; --off:#6b7280; --other:#a855f7;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans JP',sans-serif}
+.topbar{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700}
+.tabs{display:flex;gap:8px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--txt);padding:6px 10px;border-radius:10px;cursor:pointer}
+.tab.active{background:#17213a}
+.tabpane{display:none}
+.tabpane.active{display:block}
+main{padding:12px}
+.grid{display:grid;grid-template-columns:1fr 520px;gap:12px}
+.left,.right{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.fatigue{border:1px solid var(--line);background:#14203a;color:var(--txt);border-radius:10px;padding:6px 10px;cursor:pointer}
+.fatigue.active{outline:2px solid #93c5fd}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.l1{background:#ffd34d}.l2{background:#ff8a4d}.l3{background:#ff4d62}
+.ghost{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:6px 10px;cursor:pointer}
+.primary{background:var(--accent);border:none;color:#fff;border-radius:10px;padding:8px 12px;cursor:pointer}
+.canvasWrap{position:relative;border:1px dashed var(--line);border-radius:12px;background:#101828;aspect-ratio:3/4;overflow:hidden}
+.canvasWrap img{position:absolute;inset:0;margin:auto;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.canvasWrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.weekbar{display:grid;grid-template-columns:auto 1fr auto auto;gap:8px;align-items:center}
+.chips{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.chip{border:1px solid var(--line);background:#131f36;color:var(--txt);border-radius:10px;padding:6px;cursor:pointer;text-align:center}
+.chip.active{outline:2px solid var(--accent)}
+.chip .km{font-size:12px;color:var(--muted)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.qbtn{border:none;border-radius:999px;padding:6px 10px;color:#fff;cursor:pointer}
+.qbtn[data-tag="ジョグ"]{background:var(--jog)}
+.qbtn[data-tag="ポイント"]{background:var(--point)}
+.qbtn[data-tag="補強"]{background:var(--sup)}
+.qbtn[data-tag="オフ"]{background:var(--off)}
+.qbtn[data-tag="その他"]{background:var(--other)}
+.qbtn.on{outline:2px solid #93c5fd}
+.formcol label{display:block;margin-top:8px}
+.formcol input,.formcol textarea{width:100%;background:#0c1425;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px}
+.savebar{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.monthbar{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:8px;margin-bottom:10px}
+.legend{display:flex;gap:10px;align-items:center}
+.legend .dot{width:12px;height:12px}
+.dot.jog{background:var(--jog)} .dot.point{background:var(--point)} .dot.sup{background:var(--sup)} .dot.off{background:var(--off)} .dot.other{background:var(--other)}
+.monthlist{display:grid;gap:4px}
+.row{display:grid;grid-template-columns:80px 1fr 80px;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px;background:#111a30}
+.row .tags{display:flex;gap:4px;align-items:center}
+.tag{display:inline-block;width:10px;height:10px;border-radius:50%}
+.tag.jog{background:var(--jog)} .tag.point{background:var(--point)} .tag.sup{background:var(--sup)} .tag.off{background:var(--off)} .tag.other{background:var(--other)}
+.cover{position:fixed;inset:0;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center}
+.card{background:#0e1730;border:1px solid var(--line);border-radius:14px;padding:16px;width:min(360px,90vw)}
+.card input{width:100%;background:#0c1425;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px;margin-top:4px}
+.card .wide{width:100%;margin-top:8px}
+.muted{color:var(--muted)}
+.center{text-align:center}
+.hidden{display:none}
